@@ -1,0 +1,16 @@
+/* container: CSS Grid with auto-fit columns - each column min 160px, max 1fr */
+.mg-grid {
+  display: grid;
+  gap: 16px; /* spacing */
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  align-items: start;
+  /* optional padding around grid */
+  padding: 8px;
+}
+
+/* each item wrapper preserves aspect ratio via content inside MovieCard or Skeleton */
+.mg-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
